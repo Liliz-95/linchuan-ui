@@ -1,0 +1,6 @@
+{
+  "name": "临川 · M5 交互原型",
+  "description": "临川 Android 客户端 M5 视觉与交互高保真原型：聊天顶部状态条直达、私人生活空间（此刻/日程/空间）及隔离式开发者诊断中心。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
